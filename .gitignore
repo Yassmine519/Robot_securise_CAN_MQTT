@@ -1,0 +1,10 @@
+# Builds & environnements
+.pio/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+build/
+*.joblib.tmp
+.DS_Store
+Thumbs.db

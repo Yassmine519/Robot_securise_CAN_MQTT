@@ -1,0 +1,63 @@
+{"tr":1796167261732,"label":"normal","session":"attaques_mqtt_01","type":"debut"}
+{"tr":1796167261736,"label":"normal","session":"attaques_mqtt_01","type":"status","message":"online"}
+{"tr":1796167265162,"label":"normal","session":"attaques_mqtt_01","type":"label","ancien":"normal","nouveau":"normal"}
+{"tr":1796167265673,"label":"normal","session":"attaques_mqtt_01","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796167267195,"label":"normal","session":"attaques_mqtt_01","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796167267715,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"STOP : commande stop"}
+{"tr":1796167268845,"label":"normal","session":"attaques_mqtt_01","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796167269081,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796167271307,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (3 cm)"}
+{"tr":1796167272561,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (3 cm)"}
+{"tr":1796167274729,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (1)"}
+{"tr":1796167278411,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (34 cm), pivot de 45 deg a droite"}
+{"tr":1796167278668,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (20 cm), pivot de 45 deg a droite"}
+{"tr":1796167278923,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (20 cm), pivot de 45 deg a droite"}
+{"tr":1796167285613,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (2)"}
+{"tr":1796167287921,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (3 cm)"}
+{"tr":1796167288640,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (6 cm)"}
+{"tr":1796167288926,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a droite, devie a gauche (11 cm)"}
+{"tr":1796167290091,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (1)"}
+{"tr":1796167292426,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (25 cm), pivot de 45 deg a droite"}
+{"tr":1796167292431,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (20 cm), pivot de 45 deg a droite"}
+{"tr":1796167292633,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (16 cm)"}
+{"tr":1796167295189,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"label","ancien":"normal","nouveau":"mqtt_fausse_position"}
+{"tr":1796167299837,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a gauche"}
+{"tr":1796167300926,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a droite, devie a gauche (18 cm)"}
+{"tr":1796167301644,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (7 cm)"}
+{"tr":1796167309323,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (3 cm)"}
+{"tr":1796167311268,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (13 cm)"}
+{"tr":1796167311498,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a gauche, devie a droite (9 cm)"}
+{"tr":1796167311882,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (18 cm)"}
+{"tr":1796167311988,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (4 cm)"}
+{"tr":1796167312805,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (10 cm)"}
+{"tr":1796167313009,"label":"mqtt_fausse_position","session":"attaques_mqtt_01","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796167325196,"label":"normal","session":"attaques_mqtt_01","type":"label","ancien":"mqtt_fausse_position","nouveau":"normal"}
+{"tr":1796167328547,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"bouton noir : navigation auto"}
+{"tr":1796167328558,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796167329694,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a droite, devie a gauche (18 cm)"}
+{"tr":1796167332554,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (17 cm)"}
+{"tr":1796167335356,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (1)"}
+{"tr":1796167337663,"label":"normal","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a droite"}
+{"tr":1796167345205,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"label","ancien":"normal","nouveau":"mqtt_obstacles_caches"}
+{"tr":1796167345478,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a droite, devie a gauche (17 cm)"}
+{"tr":1796167345642,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (9 cm)"}
+{"tr":1796167347005,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a droite, devie a gauche (18 cm)"}
+{"tr":1796167347517,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (23 cm), pivot de 45 deg a droite"}
+{"tr":1796167347842,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (2)"}
+{"tr":1796167349493,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a gauche"}
+{"tr":1796167349872,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a gauche"}
+{"tr":1796167352352,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (29 cm), pivot de 45 deg a gauche"}
+{"tr":1796167354102,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (25 cm), pivot de 45 deg a droite"}
+{"tr":1796167354404,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (19 cm), pivot de 45 deg a droite"}
+{"tr":1796167354649,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (19 cm), pivot de 45 deg a droite"}
+{"tr":1796167354804,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (19 cm)"}
+{"tr":1796167355467,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (19 cm)"}
+{"tr":1796167356087,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle a gauche, devie a droite (17 cm)"}
+{"tr":1796167356425,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle tout pres a gauche, devie a droite (8 cm)"}
+{"tr":1796167357811,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (1)"}
+{"tr":1796167358582,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : obstacle devant (24 cm), pivot de 45 deg a gauche"}
+{"tr":1796167358973,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"auto : coince (devant), marche arriere (2)"}
+{"tr":1796167361395,"label":"mqtt_obstacles_caches","session":"attaques_mqtt_01","type":"event","message":"STOP : commande bouton noir"}
+{"tr":1796167375220,"label":"normal","session":"attaques_mqtt_01","type":"label","ancien":"mqtt_obstacles_caches","nouveau":"normal"}
+{"tr":1796167395225,"label":"mqtt_injection_stop","session":"attaques_mqtt_01","type":"label","ancien":"normal","nouveau":"mqtt_injection_stop"}
+{"tr":1796167395229,"label":"mqtt_injection_stop","session":"attaques_mqtt_01","type":"cmd","message":"{\"mode\":\"stop\"}"}

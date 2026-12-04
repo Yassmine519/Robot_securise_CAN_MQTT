@@ -1,0 +1,68 @@
+{"tr":1796170213196,"label":"normal","session":"normal_03","type":"debut"}
+{"tr":1796170213200,"label":"normal","session":"normal_03","type":"status","message":"online"}
+{"tr":1796170224793,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170224921,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170230073,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a droite, devie a gauche (19 cm)"}
+{"tr":1796170230340,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a gauche"}
+{"tr":1796170230894,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a droite, devie a gauche (13 cm)"}
+{"tr":1796170239396,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a gauche, devie a droite (17 cm)"}
+{"tr":1796170239503,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle tout pres a gauche, devie a droite (9 cm)"}
+{"tr":1796170239503,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle devant (34 cm), pivot de 45 deg a droite"}
+{"tr":1796170239632,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle tout pres a gauche, devie a droite (6 cm)"}
+{"tr":1796170239632,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle devant (32 cm), pivot de 45 deg a droite"}
+{"tr":1796170239798,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a droite"}
+{"tr":1796170241235,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle tout pres a gauche, devie a droite (3 cm)"}
+{"tr":1796170255460,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170256288,"label":"normal","session":"normal_03","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796170257887,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170269694,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170270110,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170270128,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a gauche, devie a droite (11 cm)"}
+{"tr":1796170270320,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle tout pres a gauche, devie a droite (9 cm)"}
+{"tr":1796170270384,"label":"normal","session":"normal_03","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796170271603,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170271996,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170271996,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a gauche, devie a droite (18 cm)"}
+{"tr":1796170278800,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170287585,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170287752,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170287753,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a droite, devie a gauche (11 cm)"}
+{"tr":1796170291783,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170295404,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170295611,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170299579,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170303807,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170304522,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170304523,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle a droite, devie a gauche (19 cm)"}
+{"tr":1796170306895,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"path\",\"name\":\"ar\",\"speed\":30}"}
+{"tr":1796170307014,"label":"normal","session":"normal_03","type":"event","message":"parcours ar lance (4 etapes, vitesse 30 %)"}
+{"tr":1796170307740,"label":"normal","session":"normal_03","type":"event","message":"parcours ar : etape 1/4 avance 50 cm"}
+{"tr":1796170309749,"label":"normal","session":"normal_03","type":"event","message":"parcours ar : etape 2/4 tourne +180 deg"}
+{"tr":1796170309844,"label":"normal","session":"normal_03","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796170316453,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"path\",\"name\":\"rect\",\"speed\":30}"}
+{"tr":1796170316576,"label":"normal","session":"normal_03","type":"event","message":"parcours rect lance (8 etapes, vitesse 30 %)"}
+{"tr":1796170317324,"label":"normal","session":"normal_03","type":"event","message":"parcours rect : etape 1/8 avance 50 cm"}
+{"tr":1796170318623,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170318856,"label":"normal","session":"normal_03","type":"event","message":"STOP : passage en navigation auto"}
+{"tr":1796170318857,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170320751,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170321006,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170321825,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle devant (20 cm), pivot de 45 deg a droite"}
+{"tr":1796170322138,"label":"normal","session":"normal_03","type":"event","message":"auto : obstacle devant (20 cm), pivot de 45 deg a droite"}
+{"tr":1796170325493,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170325672,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170326470,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170326741,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170328150,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796170328238,"label":"normal","session":"normal_03","type":"event","message":"STOP : commande stop"}
+{"tr":1796170330604,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"manual\",\"l\":25,\"r\":25}"}
+{"tr":1796170332345,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170332435,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170333778,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170333947,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170334552,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170334604,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170334859,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170335084,"label":"normal","session":"normal_03","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170335135,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170335243,"label":"normal","session":"normal_03","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}

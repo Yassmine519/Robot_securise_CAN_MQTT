@@ -1,0 +1,63 @@
+{"tr":1796169998678,"label":"normal","session":"attaques_mqtt_02","type":"debut"}
+{"tr":1796169998682,"label":"normal","session":"attaques_mqtt_02","type":"status","message":"online"}
+{"tr":1796169998860,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (25 cm), pivot de 45 deg a droite"}
+{"tr":1796169999372,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (32 cm), pivot de 45 deg a gauche"}
+{"tr":1796169999430,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : coince (pivots sans issue), marche arriere (1)"}
+{"tr":1796170000433,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (26 cm), pivot de 45 deg a droite"}
+{"tr":1796170002053,"label":"normal","session":"attaques_mqtt_02","type":"label","ancien":"normal","nouveau":"normal"}
+{"tr":1796170006149,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (18 cm)"}
+{"tr":1796170006941,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (7 cm)"}
+{"tr":1796170022076,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"label","ancien":"normal","nouveau":"mqtt_injection_stop"}
+{"tr":1796170022078,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796170022124,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"STOP : commande stop"}
+{"tr":1796170023659,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170025093,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"label","ancien":"mqtt_injection_stop","nouveau":"mqtt_injection_stop"}
+{"tr":1796170025094,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796170025373,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"STOP : commande stop"}
+{"tr":1796170025507,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170025782,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170026162,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (19 cm)"}
+{"tr":1796170026705,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (8 cm)"}
+{"tr":1796170027959,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (4 cm)"}
+{"tr":1796170028098,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"label","ancien":"mqtt_injection_stop","nouveau":"mqtt_injection_stop"}
+{"tr":1796170028099,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796170028240,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"event","message":"STOP : commande stop"}
+{"tr":1796170029196,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796170030515,"label":"mqtt_injection_stop","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170031102,"label":"normal","session":"attaques_mqtt_02","type":"label","ancien":"mqtt_injection_stop","nouveau":"normal"}
+{"tr":1796170032705,"label":"normal","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170032784,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170032785,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (18 cm)"}
+{"tr":1796170032906,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796170034134,"label":"normal","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170034363,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170034533,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (19 cm)"}
+{"tr":1796170039133,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (7 cm)"}
+{"tr":1796170047154,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (17 cm)"}
+{"tr":1796170047308,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a gauche"}
+{"tr":1796170048708,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (15 cm)"}
+{"tr":1796170049421,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (7 cm)"}
+{"tr":1796170049866,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (10 cm)"}
+{"tr":1796170050227,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle tout pres a droite, devie a gauche (9 cm)"}
+{"tr":1796170050406,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : coince (devant), marche arriere (1)"}
+{"tr":1796170056106,"label":"mqtt_flood","session":"attaques_mqtt_02","type":"label","ancien":"normal","nouveau":"mqtt_flood"}
+{"tr":1796170057750,"label":"mqtt_flood","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (34 cm), pivot de 45 deg a gauche"}
+{"tr":1796170059375,"label":"mqtt_flood","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (12 cm)"}
+{"tr":1796170060913,"label":"mqtt_flood","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a droite, devie a gauche (11 cm)"}
+{"tr":1796170066267,"label":"normal","session":"attaques_mqtt_02","type":"label","ancien":"mqtt_flood","nouveau":"normal"}
+{"tr":1796170069406,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a gauche, devie a droite (19 cm)"}
+{"tr":1796170070746,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a gauche, devie a droite (17 cm)"}
+{"tr":1796170071679,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (35 cm), pivot de 45 deg a droite"}
+{"tr":1796170073129,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (27 cm), pivot de 45 deg a droite"}
+{"tr":1796170073129,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle a gauche, devie a droite (18 cm)"}
+{"tr":1796170076316,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (34 cm), pivot de 45 deg a droite"}
+{"tr":1796170077881,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (28 cm), pivot de 45 deg a droite"}
+{"tr":1796170077881,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : coince (devant), marche arriere (1)"}
+{"tr":1796170077881,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796170077882,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"auto : obstacle devant (34 cm), pivot de 45 deg a droite"}
+{"tr":1796170081158,"label":"normal","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"manual\",\"l\":-25,\"r\":-25}"}
+{"tr":1796170082729,"label":"normal","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"stop\"}"}
+{"tr":1796170083744,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"STOP : commande stop"}
+{"tr":1796170084709,"label":"normal","session":"attaques_mqtt_02","type":"cmd","message":"{\"mode\":\"auto\",\"speed\":25}"}
+{"tr":1796170085280,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796170087327,"label":"normal","session":"attaques_mqtt_02","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}

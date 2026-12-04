@@ -1,0 +1,7 @@
+{"tr":1796166150202,"label":"normal","session":"normal_01","type":"debut"}
+{"tr":1796166150207,"label":"normal","session":"normal_01","type":"status","message":"online"}
+{"tr":1796166319343,"label":"normal","session":"normal_01","type":"event","message":"bouton noir : navigation auto"}
+{"tr":1796166319376,"label":"normal","session":"normal_01","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
+{"tr":1796166325672,"label":"normal","session":"normal_01","type":"event","message":"STOP : MQTT perdu (le broker ne repond plus)"}
+{"tr":1796166352706,"label":"normal","session":"normal_01","type":"event","message":"bouton noir : navigation auto"}
+{"tr":1796166352707,"label":"normal","session":"normal_01","type":"event","message":"navigation auto demarree (25 %, evitement ultrasons)"}
